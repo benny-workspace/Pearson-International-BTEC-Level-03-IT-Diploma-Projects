@@ -140,7 +140,7 @@ Through these projects, I've demonstrated competency in:
 
 ## ���� About
 
-**Student Name:** Benny Brown  
+**Student Name:** Basuru Amarasinghe (Benny)  
 **Studied At:** CCL Academy (PVT) LTD  
 **Qualification:** Pearson International BTEC Level 3 Diploma in IT  
 **Completion Date:** August 2025  
